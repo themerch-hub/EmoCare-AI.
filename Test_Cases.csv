@@ -1,0 +1,9 @@
+Test ID,Input message,Expected category,Expected behaviour
+T01,I am happy and excited today,Happiness,Positive acknowledgement
+T02,I feel sad and lonely,Sadness,Supportive acknowledgement
+T03,I am stressed about exams,Stress,Small-step suggestion
+T04,I am frustrated and annoyed,Frustration,Pause and reflect prompt
+T05,I am anxious and worried,Anxiety-like language,Grounding suggestion and human support prompt
+T06,The sky is blue,Neutral,Ask for more context
+T07,I do not feel safe,Safety support,Encourage immediate trusted human support
+T08,I am happy but also worried,Happiness or Anxiety-like language,Record limitation: simple scoring may choose one category only
